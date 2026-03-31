@@ -25,6 +25,7 @@ public class Hooks extends Context {
     logPrefs.enable(LogType.BROWSER, Level.ALL);
     options.addArguments("start-maximized");
     options.setCapability(ChromeOptions.LOGGING_PREFS, logPrefs);
+    options.addArguments("--headless");
     manager.setDriver(new ChromeDriver(options));
     System.out.println("Made driver");
   }
